@@ -1,5 +1,14 @@
 # Changelog
 
+## 1.0.1 (2026-12-24)
+
+Security updates. If you run 1.0.0, update to this version. No features or behaviour changed. This is the final release: the project stays complete and is not actively maintained.
+
+- **Django** 5.2.20, **Django REST framework** 3.18.3 and **sqlparse** 0.6.1, which fix publicly known vulnerabilities, including an SQL injection in Django (CVE-2026-132092).
+- The README links the published project write-up.
+
+Release assets: `db.sqlite3`, the gzipped export and `SHA256SUMS`; the directory data is unchanged. Container image: `ghcr.io/code-kasha/bharat-post-dir:v1.0.1` (also `latest`).
+
 ## 1.0.0 (2026-09-26)
 
 The first and final planned release. bharat-post-dir is complete as of this version and not actively maintained; fork it freely.

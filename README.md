@@ -1,4 +1,4 @@
-A helper that tells you which India Post offices sit behind a PIN code or place name, ready to drop into your own applications as a JSON API or a Docker image. Read the [project write-up](http://localhost:3000/projects/bharat-post-dir) for background.
+A helper that tells you which India Post offices sit behind a PIN code or place name, ready to drop into your own applications as a JSON API or a Docker image. Read the [project write-up](https://www.akashdamle.in/projects/bharat-post-dir) for background.
 
 [![CI](https://github.com/code-kasha/bharat-post-dir/actions/workflows/ci.yml/badge.svg)](https://github.com/code-kasha/bharat-post-dir/actions/workflows/ci.yml)
 [![Latest release](https://img.shields.io/github/v/release/code-kasha/bharat-post-dir)](https://github.com/code-kasha/bharat-post-dir/releases/latest)
@@ -7,7 +7,7 @@ A helper that tells you which India Post offices sit behind a PIN code or place 
 [![Python 3.13](https://img.shields.io/badge/python-3.13-blue.svg)](https://www.python.org/)
 [![Django 5.2 LTS](https://img.shields.io/badge/django-5.2%20LTS-0c4b33.svg)](https://docs.djangoproject.com/en/5.2/)
 
-[Live demo](https://bharat-post-dir.onrender.com/) (until 26 December 2026) · [Download v1.0.0](https://github.com/code-kasha/bharat-post-dir/releases/latest) · [API reference](docs/api.md) · [Download the whole directory](docs/api.md#the-whole-directory-in-one-download) · [Your own dataset](docs/datasets.md) · [Deploy it yourself](docs/deployment.md) · [Contributing](CONTRIBUTING.md)
+[Live demo](https://bharat-post-dir.onrender.com/) (until 26 December 2026) · [Download v1.0.1](https://github.com/code-kasha/bharat-post-dir/releases/latest) · [API reference](docs/api.md) · [Download the whole directory](docs/api.md#the-whole-directory-in-one-download) · [Your own dataset](docs/datasets.md) · [Deploy it yourself](docs/deployment.md) · [Contributing](CONTRIBUTING.md)
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="docs/images/home-dark.png">
@@ -48,7 +48,7 @@ Then open the [lookup page](http://127.0.0.1:8000/), the [API documentation](htt
 **With Docker.** No clone needed: run the published image (amd64 and arm64). These commands are the same in bash, zsh, PowerShell, cmd and Git Bash:
 
 ```sh
-docker run -d --rm --name app-demo -p 127.0.0.1:18000:8000 ghcr.io/code-kasha/bharat-post-dir:v1.0.0
+docker run -d --rm --name app-demo -p 127.0.0.1:18000:8000 ghcr.io/code-kasha/bharat-post-dir:v1.0.1
 ```
 
 Or build it from your clone with `docker build -t bharat-post-dir:local .` and run `bharat-post-dir:local` instead.
